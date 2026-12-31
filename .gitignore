@@ -1,0 +1,74 @@
+
+# ==================================
+# CASEFLOW AI - Git Ignore
+# ==================================
+
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Build output
+dist/
+build/
+Frontend/dist/
+Frontend/build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Uploaded files and generated documents
+Uploaded_PDFs/
+uploads/
+uploaded_files/
+*.tmp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing and coverage
+coverage/
+.nyc_output/
+.pytest_cache/
+.coverage
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary files
+temp/
+tmp/
+.cache/

@@ -89,7 +89,7 @@ cd Documents
 Clone the repository:
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Dharsini-23/Case_flow_BCA.git
 ```
 
 Navigate into the project folder:
